@@ -1,4 +1,4 @@
-FROM clickhouse/clickhouse-server:26.11.16.15-alpine
+FROM clickhouse/clickhouse-server:26.11.20.21-alpine
 
 COPY entrypoint.sh /entrypoint.sh
 
